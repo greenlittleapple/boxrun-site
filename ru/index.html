@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BoxRun: маршруты фарма ящиков для вашей линии в Deadlock. Как установить</title>
+<meta name="description" content="Бесплатный мод BoxRun для Deadlock помогает выучить маршруты фарма ящиков для своей линии на настоящей карте. Что это такое и как установить.">
+<meta name="theme-color" content="#1b1c2c">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://boxrun.gg/">
+<link rel="alternate" hreflang="ru" href="https://boxrun.gg/ru/">
+<!-- Machine-translated from the English page and the GameBanana install text (pi worker w986, 2026-11-26). A native
+     speaker's read is welcome. No analytics on this page: the privacy page names only the home and press pages.
+     Big Shoulders Display (wordmark only) has no Cyrillic, so the text uses system fonts. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&display=swap&text=BoxRun" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: dark;
+    --night: #1b1c2c;
+    --panel: #26273a;
+    --line: #3a3b55;
+    --ink: #ecebf5;
+    --muted: #a9a6c4;
+    --gold: #ffd23f;
+    --cyan: #62e4ef;
+    --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --body: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+    --head: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--night); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
+  a { color: var(--gold); text-underline-offset: .18em; }
+  a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; border-radius: 4px; }
+  .wrap { width: min(100% - 2rem, 42rem); margin: 0 auto; }
+  header { padding: 1.25rem 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .mark { font: 800 1.6rem/1 var(--display); color: var(--gold); text-decoration: none; letter-spacing: .02em; }
+  .lang { font-size: .9rem; }
+  h1 { font: 700 clamp(1.7rem, 5.5vw, 2.3rem)/1.15 var(--head); margin: 1.75rem 0 1rem; text-wrap: balance; }
+  h2 { font: 700 1.35rem/1.2 var(--head); margin: 2.5rem 0 .8rem; }
+  p { margin: 0 0 1rem; }
+  .muted { color: var(--muted); }
+  .note { padding: .8rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; font-size: .95rem; color: var(--muted); }
+  .note p { margin: 0 0 .4rem; }
+  .note p:last-child { margin: 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0 .5rem; }
+  .btn { display: inline-block; padding: .75rem 1.2rem; border-radius: 10px; font-weight: 700; text-decoration: none; border: 2px solid var(--gold); }
+  .btn.primary { background: var(--gold); color: #1d1a10; }
+  .btn.quiet { color: var(--gold); }
+  ol { margin: 0; padding: 0 0 0 1.5rem; }
+  ol li { margin: 0 0 .8rem; padding-left: .25rem; }
+  ol li p { margin: .4rem 0 0; }
+  ol li::marker { color: var(--cyan); font-weight: 700; }
+  ul { margin: 0; padding: 0 0 0 1.2rem; color: var(--muted); }
+  ul li { margin: 0 0 .5rem; }
+  ul li::marker { color: var(--cyan); }
+  code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .92em; color: var(--cyan); }
+  .en { font-weight: 700; color: var(--ink); }
+  footer { margin-top: 3rem; padding: 2rem 0 3rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+  footer p { margin: 0 0 .4rem; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="mark" href="/" lang="en">BoxRun</a>
+  <a class="lang" href="/" lang="en" hreflang="en">English</a>
+</header>
+
+<main class="wrap">
+  <div class="note">
+    <p>Эта страница переведена с английского машинным переводом. Если вы говорите по-русски и видите ошибку или странную фразу, напишите в <a href="https://discord.com/invite/kMaQcMWdsA" rel="noopener">Discord</a> или на почту <a href="mailto:contact@boxrun.gg">contact@boxrun.gg</a>, я поправлю.</p>
+    <p lang="en">This page is machine-translated from English. A read by a native speaker is welcome.</p>
+  </div>
+
+  <h1>BoxRun: учите маршруты фарма ящиков для своей линии</h1>
+  <p>Бесплатный мод BoxRun для Deadlock помогает выучить маршруты фарма ящиков на настоящей карте игры. Начните со стартового набора, в нём 16 маршрутов по сторонам карты и линиям, от лёгких к сложным. Первый из них, AM Green easy, короткий, на нём 6 ящиков. Или откройте FARM и выберите, где вы фармите: любая линия, лес или мид-босс.</p>
+  <p>На большинстве маршрутов стартового набора с вами бежит призрак хорошего забега, за героя, которым его прошли. Кнопка WATCH показывает его забег сзади, чтобы сначала посмотреть путь. Ещё в моде есть маршруты на передвижение, недельная таблица рекордов и редактор, в котором можно сделать свой маршрут и поделиться им коротким кодом.</p>
+  <p class="muted">Меню мода на английском, поэтому названия кнопок ниже написаны так же, как в игре.</p>
+
+  <div class="actions">
+    <a class="btn primary" href="https://gamebanana.com/mods/733166" rel="noopener">Скачать на GameBanana</a>
+    <a class="btn quiet" href="https://discord.com/invite/kMaQcMWdsA" rel="noopener">Discord BoxRun</a>
+  </div>
+  <p class="muted">Бесплатно. Архив 3,9 МБ, после установки один файл 48 МБ.</p>
+
+  <h2>Как установить</h2>
+  <ol>
+    <li>Установите BoxRun со <a href="https://gamebanana.com/mods/733166" rel="noopener">страницы на GameBanana</a> через менеджер модов. В <a href="https://deadlockmods.app/" rel="noopener">Deadlock Mod Manager</a> это кнопка <span class="en">1-Click Install</span> на странице мода, в Grimoire обычная установка.</li>
+    <li>Тем же способом установите <a href="https://gamebanana.com/mods/667277" rel="noopener">MapList</a>, после BoxRun. MapList добавляет в меню Esc список <span class="en">CUSTOM MAPS</span>.</li>
+    <li>Если MapList уже стоял и BoxRun в списке нет, выключите в менеджере оба мода, потом включите BoxRun, а потом MapList.</li>
+    <li>Запустите Deadlock из менеджера модов. Deadlock Mod Manager при каждом запуске спрашивает про моды-карты (<span class="en">Map mods are installed</span>). Нажмите <span class="en">Launch Anyway</span>, потому что <span class="en">Disable Map Mods &amp; Launch</span> выключает BoxRun. В Grimoire запускайте через <span class="en">Launch Modded</span>.</li>
+    <li>В хабе нажмите Esc. BoxRun есть в списке <span class="en">CUSTOM MAPS</span>, внизу колонки друзей справа. Нажмите на него, чтобы загрузить карту.</li>
+    <li>Если его нет в списке, откройте консоль (F7) и введите <code>map boxrun_midtown</code>. Если консоль не открывается, включите <span class="en">Dev command console</span> в настройках игры.</li>
+    <li>После появления на карте подождите до минуты, пока мод загрузится и перед вами появится меню BoxRun. На некоторых ПК это занимает больше времени.</li>
+    <li>Чтобы нажать кнопку меню, наведите на неё прицел и выстрелите или ударьте. При первом запуске нажмите <span class="en">PLAY</span> в <span class="en">QUICK START</span> или <span class="en">START HERE</span> на экране <span class="en">HOME</span>, и откроется первый маршрут стартового набора, <span class="en">AM Green easy</span>. Весь набор есть в библиотеке, в разделе <span class="en">STARTER SET</span>.
+      <p class="muted">В некоторых сетях стартовый набор загружается до минуты. Для <span class="en">SHARE</span> и <span class="en">SEND MY BEST</span> по-прежнему нужен основной сервер BoxRun.</p></li>
+    <li>Если закрыли меню, нажмите 0 или введите <code>boxrun</code> в консоли. Клавиша 6 перезапускает забег. Горячие клавиши выключаются в <span class="en">OPTIONS</span> переключателем <span class="en">6 7 8 KEYS</span> (или <span class="en">HOTKEYS</span> в <span class="en">HELP</span>).</li>
+  </ol>
+  <p class="muted">После обновления Deadlock менеджеру модов иногда нужно вернуть моды на место (в Grimoire это кнопка Fix). Так бывает со всеми модами для Deadlock. Новые версии BoxRun выходят на GameBanana, и обновить мод можно в менеджере.</p>
+
+  <h2>Это безопасно?</h2>
+  <ul>
+    <li>Это одна карта, которую вы загружаете сами. Обычные матчи её не загружают, и в них ничего не меняется.</li>
+    <li>Никаких DLL, инъекций и программ вне игры.</li>
+    <li>Ваши маршруты и время хранятся на вашем ПК, пока вы не нажмёте <span class="en">SHARE</span>. <span class="en">SHARE</span> публикует маршрут и его призрак под коротким кодом, и маршрут попадает в библиотеку в игре с названием и автором, если не выбрать <span class="en">CODE ONLY</span>.</li>
+    <li>Недельная таблица: <span class="en">SEND MY BEST</span> отправляет в таблицу этой недели ваше имя в Steam, время и призрак, только когда вы нажмёте эту кнопку. <span class="en">REMOVE MY TIME</span> убирает их оттуда.</li>
+    <li>Мод отправляет анонимные счётчики без ID, без ваших маршрутов, времени, имени и Steam ID. Их можно выключить в <span class="en">OPTIONS</span>. Подробно (на английском) на <a href="/privacy/" hreflang="en">странице о приватности</a>.</li>
+    <li>Код BoxRun написан с помощью ИИ (Claude Code от Anthropic). Арт, звуки и шрифты в моде взяты из самой игры.</li>
+  </ul>
+
+  <h2>Вопросы</h2>
+  <p>Вопросы по установке, баги и маршруты пишите в <a href="https://discord.com/invite/kMaQcMWdsA" rel="noopener">Discord BoxRun</a> или на почту <a href="mailto:contact@boxrun.gg">contact@boxrun.gg</a>. В Discord общаются по-английски, но можно написать и по-русски.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="/" lang="en" hreflang="en">boxrun.gg (English)</a> &middot; <a href="/privacy/" hreflang="en">Privacy</a></p>
+    <p>BoxRun сделан фанатом игры. Он не связан с Valve и не сделан Valve. Deadlock является товарным знаком Valve Corporation.</p>
+  </div>
+</footer>
+</body>
+</html>

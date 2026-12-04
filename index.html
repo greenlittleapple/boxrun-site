@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BoxRun: practice box routes and speedruns in Deadlock</title>
-<meta name="description" content="BoxRun is a free Deadlock mod with timed box routes and movement lines on the real map. Race a ghost of the best run, share routes by short code, and try for a place on the weekly board. It's a map your mod manager installs, with no app to run and no account to sign in to.">
-<meta property="og:title" content="BoxRun: practice box routes and speedruns in Deadlock">
-<meta property="og:description" content="A free Deadlock mod: practice box routes and movement lines on the real map against a ghost, then make and share your own routes.">
+<title>BoxRun: learn your lane's box routes in Deadlock</title>
+<meta name="description" content="BoxRun is a free Deadlock mod for learning your lane's box routes on the real map. Start with a starter set of 16 routes sorted by side and lane from easy to hard, most with a ghost of a good run to race, or pick where you farm. It's a map your mod manager installs, with no app to run and no account to sign in to.">
+<meta property="og:title" content="BoxRun: learn your lane's box routes in Deadlock">
+<meta property="og:description" content="A free Deadlock mod for learning your lane's box routes on the real map, with a starter set from easy to hard and ghosts of good runs to race.">
+<link rel="alternate" hreflang="en" href="https://boxrun.gg/">
+<link rel="alternate" hreflang="ru" href="https://boxrun.gg/ru/">
+<link rel="alternate" hreflang="x-default" href="https://boxrun.gg/">
 <meta property="og:url" content="https://boxrun.gg/">
 <meta name="theme-color" content="#1b1c2c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -143,7 +146,6 @@
     .btn.flash { animation: none; outline: 3px solid var(--cyan); outline-offset: 4px; }
   }
   .fine { margin: 1rem 0 0; font-size: .9rem; color: var(--muted); }
-  #soon { margin: 0 auto; max-width: 30rem; font-size: 1rem; }
   #hero-discord-line { margin-top: .35rem; }
 
   /* Sections */
@@ -273,13 +275,13 @@
     <div class="floor" aria-hidden="true"></div>
     <div class="wrap">
       <!-- A finish card like the one in the mod; it plays one run against a ghost on load, then stays. -->
-      <div class="card" role="img" aria-label="A BoxRun finish card: HK Yellow 1, 15 checkpoints, 5 notes, finished in 28.250 seconds as Abrams with default souls, the Eternus tier, 0.412 seconds ahead of the ghost">
-        <p class="card-title">HK Yellow 1</p>
-        <p class="card-meta"><span>15 checkpoints</span> <span>5 notes</span> <span>Abrams, default souls</span></p>
-        <p class="tiers"><span class="t-eternus">Eternus <b>30.0</b></span> <span class="t-oracle">Oracle <b>37.5</b></span> <span class="t-initiate">Initiate <b>45.0</b></span></p>
-        <p class="clock" id="clock">28<small>.250</small></p>
+      <div class="card" role="img" aria-label="A BoxRun finish card: York boxes, a farm route in the Hidden King yellow lane with 13 boxes, finished in 25.811 seconds, the Eternus tier, 0.429 seconds ahead of the ghost">
+        <p class="card-title">York boxes</p>
+        <p class="card-meta"><span>Hidden King, yellow lane</span> <span>13 boxes</span></p>
+        <p class="tiers"><span class="t-eternus">Eternus <b>26.5</b></span> <span class="t-oracle">Oracle <b>34.5</b></span> <span class="t-initiate">Initiate <b>52.5</b></span></p>
+        <p class="clock" id="clock">25<small>.811</small></p>
         <div class="dots" id="dots" aria-hidden="true"></div>
-        <p class="result" id="result">Eternus: 0.412 ahead of the ghost</p>
+        <p class="result" id="result">Eternus: 0.429 ahead of the ghost</p>
       </div>
 
       <svg class="route" id="route" viewBox="0 0 540 150" aria-hidden="true">
@@ -297,18 +299,18 @@
         <text class="tag" x="512" y="76" text-anchor="middle">END</text>
       </svg>
 
-      <h1>Practice box routes and speedruns on the real Deadlock map</h1>
-      <p class="lede">BoxRun is a free mod. Run box routes and movement lines against a ghost of the best run, see your time and tier at the finish, and make your own routes to share as one short code.</p>
+      <h1>Learn your lane's box routes in Deadlock</h1>
+      <p class="lede">BoxRun is a free mod. Start with the starter set, 16 routes sorted by side and lane from easy to hard, most with a ghost of a good run to race, or pick where you farm and run that lane's routes. Movement routes, a weekly board and routes you make yourself are in there too.</p>
       <div class="actions">
-        <!-- Filled from SITE in the script at the bottom: the GameBanana link and the clip. -->
-        <a class="btn primary" href="https://gamebanana.com/" id="download" hidden>Download on GameBanana</a>
-        <a class="btn quiet" href="https://deadlockmods.app/" id="dmm" hidden>Install with Mod Manager</a>
+        <!-- The links are in the HTML so pages and tools that don't run scripts get them. The script at the bottom
+             sets them again from SITE (the Mod Manager link from SITE.dmmFile) and shows the clip. -->
+        <a class="btn primary" href="https://gamebanana.com/mods/733166" id="download">Download on GameBanana</a>
+        <a class="btn quiet" href="deadlock-mod-manager:https://gamebanana.com/mmdl/1916058,Mod,733166" id="dmm">Install with Mod Manager</a>
         <a class="btn quiet" href="https://discord.com/invite/kMaQcMWdsA" id="hero-discord" rel="noopener">Join the Discord</a>
         <a class="btn quiet" href="#clip" id="watch" hidden>Watch the clip</a>
       </div>
-      <p class="fine" id="soon">Coming soon to GameBanana. Free, a 3.6 MB download (44 MB once unpacked), and it's its own map, so normal matches aren't touched.</p>
-      <p class="fine" id="free" hidden>Free. A 3.6 MB download (44 MB once unpacked). It's its own map, so normal matches aren't touched.</p>
-      <p class="fine" id="dmm-line" hidden>Install with Mod Manager opens <a href="https://deadlockmods.app/" rel="noopener">Deadlock Mod Manager</a> and installs BoxRun. Then install <a href="https://gamebanana.com/mods/667277" rel="noopener">MapList</a> the same way, after BoxRun.</p>
+      <p class="fine" id="free">It's free on <a href="https://gamebanana.com/mods/733166" rel="noopener">GameBanana</a>, a 3.9 MB download (48 MB once installed), and it's its own map, so normal matches aren't touched.</p>
+      <p class="fine" id="dmm-line">Install with Mod Manager opens <a href="https://deadlockmods.app/" rel="noopener">Deadlock Mod Manager</a> and installs BoxRun. Then install <a href="https://gamebanana.com/mods/667277" rel="noopener">MapList</a> the same way, after BoxRun.</p>
       <p class="fine" id="hero-discord-line">Routes, times and help are shared in the Discord.</p>
     </div>
   </div>
@@ -325,21 +327,16 @@
       <h2>How it works</h2>
       <ol class="steps">
         <li>
-          <h3>Making a route</h3>
-          <p>Shoot NEW ROUTE in the BoxRun menu, walk to each spot and shoot PLACE. The first point is the start and the last is the finish. In TEST, run it, then use that run as the time to beat, which fills in the three tiers, and as the route's ghost.</p>
+          <h3>Picking a route</h3>
+          <p>The starter set has 16 routes. The first is AM Green easy, a short one with 6 boxes, and the rest are sorted by side (Archmother and Hidden King) and lane (yellow, blue and green) from easy to hard, with two Hidden King easy routes still to come. In game, START HERE on BoxRun's HOME screen opens the set, QUICK START's PLAY takes you to the first route, and STARTER SET in the library has the whole set. FARM lists every farm route by souls a minute, and BY LANE opens a map of the six lanes, the jungle and mid boss, so you can pick the lane you play.</p>
         </li>
         <li>
-          <h3>Sharing a route</h3>
-          <p>SHARE copies one short code that carries the route and its ghost. If the online library can't be reached, it copies the full code instead, which works anywhere.</p>
-          <p class="code-label">A sample route's code, HK Yellow 1 (open):</p>
-          <div class="code">
-            <code id="sample">BR-882EMZ</code>
-            <button type="button" id="copy" aria-describedby="sample">Copy</button>
-          </div>
+          <h3>Running it</h3>
+          <p>Go to the start and leave the green circle, then follow the numbers. Break each marked box, and on most routes walk through it too, as you would to pick up its souls in a match. If the route has a ghost of a good run, it leaves the start with you, played as the real hero, and WATCH follows it from behind if you want to see the line first.</p>
         </li>
         <li>
-          <h3>Racing a route</h3>
-          <p>Your friends shoot IMPORT A CODE, paste it and go to the start. Their run starts as they leave the start gate, with your ghost beside them. The cards over the start and finish show the tiers, their best, their splits, and the hero and souls each time was set with.</p>
+          <h3>Moving up</h3>
+          <p>The finish card shows your time, your tier (Eternus, Oracle or Initiate) and how far the next tier is. RUN DETAILS shows every checkpoint against your best. NEXT takes you to the next route in the set, easy ones first.</p>
         </li>
       </ol>
     </div>
@@ -347,29 +344,50 @@
 
   <section id="ideas">
     <div class="wrap">
-      <h2>Kinds of routes</h2>
+      <h2>What's in it</h2>
       <div class="kinds">
         <div>
-          <h3>Speedruns</h3>
-          <p>A loop through the map with three tier times to reach.</p>
+          <h3>Farm routes</h3>
+          <p>Box routes for each lane, the jungle and mid boss, with the boxes on the way and the souls a run picks up.</p>
         </div>
         <div>
-          <h3>Box runs</h3>
-          <p>Mark the boxes a run has to break. Every box is back at the start of each run.</p>
+          <h3>The starter set</h3>
+          <p>16 of them from easy to hard, by side and lane, some built from box routes in creators' videos.</p>
         </div>
         <div>
-          <h3>Movement challenges</h3>
-          <p>Wall jumps, dash jumps and zipline lines, timed from checkpoint to checkpoint.</p>
+          <h3>Movement routes</h3>
+          <p>Ziplines, wall jumps and the urn, timed from checkpoint to checkpoint, plus two movement challenges.</p>
         </div>
         <div>
-          <h3>Rotations</h3>
-          <p>A timed trip from one spot to another that you often make in matches.</p>
-        </div>
-        <div>
-          <h3>Soul Urn runs</h3>
-          <p>The urn starts on the ground at a spot you pick, or carried from the start.</p>
+          <h3>The weekly board</h3>
+          <p>One route a week under THIS WEEK. SEND MY BEST puts your time and ghost on the board, and RACE #1 races the fastest run.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="make">
+    <div class="wrap">
+      <h2>Making and sharing routes</h2>
+      <ol class="steps">
+        <li>
+          <h3>Making a route</h3>
+          <p>Shoot MAKE in the BoxRun menu, then NEW ROUTE, walk to each spot and place a checkpoint. The first point is the start and the last is the finish. Mark the boxes on the way, then run it and use that run as the time to beat, which fills in the three tiers, and as the route's ghost.</p>
+        </li>
+        <li>
+          <h3>Sharing a route</h3>
+          <p>SHARE copies one short code that carries the route and its ghost, and lists the route in the in-game library unless you pick CODE ONLY. If the online library can't be reached, it copies the full code instead, which works anywhere.</p>
+          <p class="code-label">A sample route's code, York boxes (open):</p>
+          <div class="code">
+            <code id="sample">BR-882EMZ</code>
+            <button type="button" id="copy" aria-describedby="sample">Copy</button>
+          </div>
+        </li>
+        <li>
+          <h3>Racing a route</h3>
+          <p>Your friends press IMPORT in the library, paste the code and go to the start. Their run starts as they leave the start gate, with your ghost beside them. The cards over the start and finish show the tiers, their best, their splits, and the hero each time was set with.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -378,7 +396,7 @@
       <h2>What a route holds</h2>
       <ul class="list">
         <li><b>Guided or open.</b> A guided route has a checkpoint at every turn and notes that explain the line. An open route has a start, a finish and the boxes to break, in any order and by any path.</li>
-        <li><b>Boxes to break.</b> A run that misses one shows its time as Incomplete, with the box it missed, and doesn't count as a best.</li>
+        <li><b>Boxes to break.</b> On most routes you break each box and walk through it, as you would for its souls in a match. A run that misses one shows its time as Incomplete, with the box it missed, and doesn't count as a best.</li>
         <li><b>Three tiers.</b> Eternus, Oracle and Initiate times. The finish card shows the tier you reached and how far the next one is.</li>
         <li><b>Splits and legs.</b> Your time at every checkpoint against your best, named legs, and your best possible time from your fastest sections.</li>
         <li><b>Notes.</b> Up to 50 tips placed on the route, each shown near the checkpoint it belongs to.</li>
@@ -402,16 +420,16 @@
       <ul class="list">
         <li><b>One team.</b> Every route plays on one team, so every zipline rides end to end and nothing on the map attacks you.</li>
         <li><b>Resets.</b> Every box comes back, dropped souls and power-ups are cleared and cooldowns reset when a run starts, when a route loads and when you start editing.</li>
-        <li><b>OPTIONS.</b> Max souls, noclip, infinite ammo, ghosts on or off, game speed, the Soul Urn, and RESET THE MAP when something's off. Camps on or off and RELOAD THE MAP are under MORE. Runs below 100% game speed don't count as bests.</li>
+        <li><b>OPTIONS.</b> Max souls, noclip, infinite ammo, ghosts and camps on or off, game speed, the Soul Urn, and RESET THE MAP when something's off. RELOAD THE MAP is under MORE. Runs below 100% game speed don't count as bests.</li>
       </ul>
     </div>
   </section>
 
   <section id="creators">
     <div class="wrap">
-      <h2>Routes from Deadlock creators</h2>
-      <p>The route list has a section for creator routes: route packs made with Deadlock creators, shown with their names in <span class="creator">purple</span>.</p>
-      <p class="muted" id="packs-empty">No creator packs are out yet. For now, BoxRun comes with sample routes I made from box routes in creators' videos, credited to them in each route's description, some in both a guided and an open version.</p>
+      <h2>Routes from creators' videos</h2>
+      <p>Some of BoxRun's farm routes are built from box routes in Deadlock creators' videos, with the video credited on each route. The library's CREATORS list groups them by video.</p>
+      <p class="muted" id="packs-empty">Each route's page names the video it comes from, and the player who built it.</p>
       <ul class="packs" id="packs" hidden></ul>
     </div>
   </section>
@@ -429,7 +447,7 @@
     <div class="wrap">
       <h2>Discord</h2>
       <div class="join">
-        <p>The BoxRun Discord is where route codes get shared: the routes forum has one post per route, with times as replies. It also has install help, bug reports, ideas, and announcements for updates and creator packs.</p>
+        <p>The BoxRun Discord is where route codes get shared. The routes forum has one post per route, with times as replies. It also has install help, bug reports, ideas, and announcements for updates and the weekly route.</p>
         <a class="btn primary" id="discord-join" href="https://discord.com/invite/kMaQcMWdsA" rel="noopener">Join the BoxRun Discord</a>
         <p class="fine">Invite: discord.com/invite/kMaQcMWdsA</p>
       </div>
@@ -443,12 +461,16 @@
         <summary>How do I install it?</summary>
         <p>Install BoxRun from the GameBanana page with a mod manager like Grimoire or Deadlock Mod Manager. Then install <a href="https://gamebanana.com/mods/667277" rel="noopener">MapList</a> the same way, after BoxRun. MapList adds the CUSTOM MAPS list to the Esc menu.</p>
         <p>Start Deadlock from the manager. In the hideout, press Esc and click BoxRun under CUSTOM MAPS, at the bottom of the friends column on the right. If it isn't listed, open the console (F7) and type <code>map boxrun_midtown</code>. Give it up to a minute after you spawn in, while the mod loads and the BoxRun menu appears in front of you. It can take longer on some PCs, so wait for the menu.</p>
-        <p>With Deadlock Mod Manager, pick Launch Anyway when it warns that map mods are installed (its main button turns BoxRun off). If you already had MapList and BoxRun isn't listed, turn both off in Mods Library, then turn on BoxRun, then MapList. The GameBanana page also has steps for installing by hand.</p>
-        <p>If you close the menu, press 0 to bring it back, or type <code>boxrun</code> in the console. 6 restarts your run. Both keys are on by default, and HELP turns them off.</p>
+        <p>Each time you launch, Deadlock Mod Manager asks about map mods. Pick Launch Anyway, since Disable Map Mods &amp; Launch turns BoxRun off. If you already had MapList and BoxRun isn't listed, turn both off in Mods Library, then turn on BoxRun, then MapList. The <a href="https://gamebanana.com/mods/733166" rel="noopener">GameBanana page</a> also has steps for installing by hand.</p>
+        <p>If you close the menu, press 0 to bring it back, or type <code>boxrun</code> in the console. 6 restarts your run. The keys are on by default, and 6 7 8 KEYS in OPTIONS (or HOTKEYS in HELP) turns them off.</p>
+      </details>
+      <details>
+        <summary>Which route should I start with?</summary>
+        <p>The starter set. START HERE on BoxRun's HOME screen opens it, QUICK START's PLAY takes you to its first route, AM Green easy, and the whole set is under STARTER SET in the library. Pick the column for the lane you play and start on the easiest route in it. NEXT on the finish card takes you along the set.</p>
       </details>
       <details>
         <summary>Is it safe? What does it change on my PC?</summary>
-        <p>BoxRun is one 44 MB addon file holding a small map you load yourself and play alone. That map loads the Deadlock map from the game files on your PC instead of carrying a copy, and it never changes them. There's no DLL, no injection and no replaced game file, and nothing changes in normal matches. A mod manager adds the addons lines to Deadlock's gameinfo.gi file, as it does for every mod. It sends anonymous counts with no ID, which OPTIONS turns off. The <a href="/privacy/">privacy page</a> lists everything it sends.</p>
+        <p>BoxRun is one 48 MB addon file holding a small map you load yourself and play alone. That map loads the Deadlock map from the game files on your PC instead of carrying a copy, and it never changes them. There's no DLL, no injection and no replaced game file, and nothing changes in normal matches. A mod manager adds the addons lines to Deadlock's gameinfo.gi file, as it does for every mod. It sends anonymous counts with no ID, which OPTIONS turns off. The <a href="/privacy/">privacy page</a> lists everything it sends.</p>
       </details>
       <details>
         <summary>Is it made with AI?</summary>
@@ -468,11 +490,11 @@
       </details>
       <details>
         <summary>Can I race my friends live?</summary>
-        <p>Not yet. Deadlock doesn't let players join custom servers the usual way, and live races are being tested with friends. For now you race each other's times and ghosts by sharing route codes.</p>
+        <p>Not for now. BoxRun is played alone, and you race your friends through their ghosts. Share a route's code, and they race your run on their own PC. The weekly board works the same way, with the fastest run's ghost to race.</p>
       </details>
       <details>
         <summary>Are there leaderboards?</summary>
-        <p>There's a weekly board for the route of the week, shown under THIS WEEK in the menu. SEND MY BEST puts your time, Steam name and ghost on it. Every route also has three tier times, your best, your splits and a ghost.</p>
+        <p>There's a weekly board for the route of the week, shown under THIS WEEK in the menu. SEND MY BEST puts your time, Steam name and ghost on it. Every route also has three tier times, your best and your splits, and your best run comes back as a ghost.</p>
       </details>
       <details>
         <summary>Does the hero matter?</summary>
@@ -503,15 +525,15 @@
     <p>Route codes and feedback go in the <a href="https://discord.com/invite/kMaQcMWdsA" rel="noopener">BoxRun Discord</a>. Updates are posted on <a href="https://x.com/boxrungg" rel="noopener">X</a>. Email: <a href="mailto:contact@boxrun.gg">contact@boxrun.gg</a>.</p>
     <p>Made by Marcus (greenlittleapple). BoxRun is free and stays free, with nothing locked. If you'd like to support it, there's a <a href="https://ko-fi.com/greenlittleapple" rel="noopener">Ko-fi</a>.</p>
     <p>Thanks to BobTheBurrito, Paolo, KStronk, meemu, squidgopro and Ariso for testing.</p>
-    <p><a href="/press/">Press kit</a> &middot; <a href="/privacy/">Privacy</a></p>
+    <p><a href="/press/">Press kit</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/ru/" lang="ru" hreflang="ru">По-русски: как установить</a></p>
     <p id="counted" hidden>This page counts visits with Cloudflare Web Analytics, which sets no cookies.</p>
     <p>BoxRun is a fan-made mod. It isn't made by or affiliated with Valve. Deadlock is a trademark of Valve Corporation.</p>
   </div>
 </footer>
 
 <script>
-// Launch links and analytics. Leave empty until they exist: the page then says "Coming soon to GameBanana",
-// hides the clip, and loads no analytics script.
+// Links and analytics. The Download and Mod Manager buttons are also written into the HTML above (keep their hrefs
+// in step with these at every upload). An empty clipId hides the clip, an empty cfBeacon loads no analytics script.
 const SITE = {
   gamebanana: "https://gamebanana.com/mods/733166",   // the GameBanana page, e.g. "https://gamebanana.com/mods/123456"
   clipId: "_umRSrqrFrg",       // the YouTube video id of the clip, e.g. "dQw4w9WgXcQ"
@@ -520,11 +542,11 @@ const SITE = {
 };
 
 (() => {
-  // HK Yellow 1's 15 points, drawn flat: start, 13 checkpoints, finish
+  // York boxes' 15 points (the sample hk_yellow_1), drawn flat: start, 13 checkpoints, finish
   const points = [[30,118],[64,98],[99,110],[133,84],[168,94],[202,72],[237,88],[271,62],
                   [306,76],[340,54],[375,68],[409,46],[444,60],[478,40],[512,50]];
   const checkpoints = points.length - 2;          // start and end aren't checkpoints
-  const finish = 28.250, ghostFinish = 28.662;
+  const finish = 25.811, ghostFinish = 26.240;
   const ns = "http://www.w3.org/2000/svg";
   const rings = document.getElementById("rings");
   const dotsBox = document.getElementById("dots");
@@ -614,20 +636,15 @@ const SITE = {
 })();
 
 (() => {
-  if (SITE.gamebanana) {
-    const dl = document.getElementById("download");
-    dl.href = SITE.gamebanana; dl.hidden = false;
-    document.getElementById("soon").hidden = true;
-    document.getElementById("free").hidden = false;
-  }
+  if (SITE.gamebanana) document.getElementById("download").href = SITE.gamebanana;
   // Deadlock Mod Manager's 1-click link, as on GameBanana's Files list (tested 2026-11-05).
-  // It names one file: SITE.dmmFile, set to the new file's id at every GameBanana upload (the release's PUBLISH steps).
+  // It names one file: SITE.dmmFile, set to the new file's id at every GameBanana upload (the release's PUBLISH steps),
+  // together with the #dmm href in the HTML above.
   // No request to GameBanana from the page: the privacy page names only Cloudflare's visit count (C, 11-11).
   const mod = (SITE.gamebanana.match(/\/mods\/(\d+)/) || [])[1];
   if (mod && SITE.dmmFile) {
     const dmm = document.getElementById("dmm");
-    dmm.href = "deadlock-mod-manager:https://gamebanana.com/mmdl/" + SITE.dmmFile + ",Mod," + mod; dmm.hidden = false;
-    document.getElementById("dmm-line").hidden = false;
+    dmm.href = "deadlock-mod-manager:https://gamebanana.com/mmdl/" + SITE.dmmFile + ",Mod," + mod;
   }
   if (SITE.clipId) {
     const f = document.createElement("iframe");
